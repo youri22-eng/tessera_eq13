@@ -1,0 +1,23 @@
+meta {
+  name: 06 - Error - Recurso no encontrado
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/api/compras/999999
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+vars:pre-request {
+  baseUrl: https://tessera.rocks
+}
+
+assert {
+  res.status: eq 404
+}

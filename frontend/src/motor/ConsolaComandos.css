@@ -1,0 +1,363 @@
+/* Respeta exactamente la paleta, tipografía y tarjetas de styles/global.css, Dashboard.css y DashboardAdmin.css */
+
+.motor-page {
+  min-height: 100vh;
+  background: var(--color-bg);
+  padding: 24px 32px;
+}
+
+.motor-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.motor-logo {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 18px;
+  color: var(--color-navy);
+  cursor: pointer;
+}
+
+.motor-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.motor-back-btn {
+  background: #fff;
+  border: 1px solid #ddd8c9;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  color: var(--color-navy);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.motor-back-btn:hover {
+  background: var(--color-container);
+}
+
+.motor-header {
+  margin-bottom: 20px;
+}
+
+.motor-title {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 24px;
+  color: var(--color-navy);
+}
+
+.motor-subtitle {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+}
+
+.motor-grid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.motor-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.motor-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  gap: 10px;
+}
+
+.motor-card-title {
+  font-family: var(--font-body);
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-navy);
+}
+
+.motor-filter-pills {
+  display: flex;
+  gap: 6px;
+}
+
+.motor-pill {
+  background: var(--color-container);
+  border: none;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.motor-pill.active,
+.motor-pill:hover {
+  background: var(--color-navy);
+  color: #fff;
+}
+
+.motor-symbol-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 410px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.motor-symbol-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #eee9d9;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.motor-symbol-row:hover {
+  background: #f7f6f2;
+}
+
+.motor-symbol-id {
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.motor-symbol-desc {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.motor-badge {
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.motor-badge.programado {
+  background: #e3f0e8;
+  color: #1f5c37;
+}
+
+.motor-badge.pausado {
+  background: #f7eed6;
+  color: #7a5a12;
+}
+
+.motor-badge.agotado,
+.motor-badge.cancelado {
+  background: #f5e1e1;
+  color: #8c2626;
+}
+
+.motor-badge.boleto {
+  background: var(--color-container);
+  color: var(--color-navy);
+}
+
+.motor-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.motor-example-btn {
+  background: #f7f6f2;
+  border: 1px solid #ddd8c9;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-family: var(--font-body);
+  color: var(--color-navy);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.motor-example-btn:hover {
+  background: var(--color-container);
+}
+
+.motor-textarea {
+  width: 100%;
+  min-height: 170px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #d7d3c8;
+  background: #1c2433;
+  color: #f3f4f6;
+  font-family: "Consolas", "Fira Code", monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+}
+
+.motor-textarea:focus {
+  border-color: var(--color-navy-hover);
+}
+
+.motor-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+  gap: 10px;
+}
+
+.motor-hint {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.motor-btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.motor-run-btn {
+  background: var(--color-navy);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 9px 22px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.motor-run-btn:hover:not(:disabled) {
+  background: var(--color-navy-hover);
+}
+
+.motor-run-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.motor-status-banner {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.motor-status-banner.ok {
+  background: #e7f3ec;
+  color: #1f5c37;
+  border: 1px solid #c3e2cf;
+}
+
+.motor-status-banner.error {
+  background: #fae8e8;
+  color: #8c2626;
+  border: 1px solid #ebcccc;
+}
+
+.motor-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #eee9d9;
+  padding-bottom: 12px;
+}
+
+.motor-output-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.motor-output-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f7f6f2;
+  font-size: 13px;
+  color: var(--color-text);
+}
+
+.motor-pre {
+  background: #f7f6f2;
+  border: 1px solid #eee9d9;
+  border-radius: 10px;
+  padding: 14px;
+  font-family: "Consolas", "Fira Code", monospace;
+  font-size: 12px;
+  color: var(--color-navy);
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.motor-ir-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.motor-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.motor-table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee9d9;
+}
+
+.motor-table td {
+  font-size: 13px;
+  color: var(--color-text);
+  padding: 9px 10px;
+  border-bottom: 1px solid #eee9d9;
+}
+
+.motor-empty {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  padding: 12px 0;
+}
+
+@media (max-width: 1024px) {
+  .motor-grid,
+  .motor-ir-compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .motor-page {
+    padding: 16px;
+  }
+}

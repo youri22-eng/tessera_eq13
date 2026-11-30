@@ -1,0 +1,23 @@
+meta {
+  name: 04 - Error - Acceso denegado
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/api/compras
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+vars:pre-request {
+  baseUrl: https://tessera.rocks
+}
+
+assert {
+  res.status: eq 403
+}

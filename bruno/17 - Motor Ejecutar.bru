@@ -1,0 +1,21 @@
+meta {
+  name: 17 - Motor Ejecutar
+  type: http
+  seq: 17
+}
+
+post {
+  url: {{baseUrl}}/api/motor/ejecutar
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "script": "PAUSAR evento2\nPAUSAR evento2\nPUBLICAR evento2\nCONSULTAR evento2\nSI evento2 == PROGRAMADO ENTONCES NOTIFICAR \"Evento publicado\""
+  }
+}

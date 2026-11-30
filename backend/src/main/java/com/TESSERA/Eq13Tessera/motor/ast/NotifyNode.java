@@ -1,0 +1,29 @@
+package com.TESSERA.Eq13Tessera.motor.ast;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public record NotifyNode(
+        String mensaje,
+        int linea
+) implements StatementNode {
+
+    @Override
+    public String getTipoNodo() {
+        return "NOTIFICAR";
+    }
+
+    @Override
+    public int getLinea() {
+        return linea;
+    }
+
+    @Override
+    public Map<String, Object> toTreeMap() {
+        Map<String, Object> map = new LinkedHashMap<>();
+        map.put("nodo", getTipoNodo());
+        map.put("mensaje", mensaje);
+        map.put("linea", linea);
+        return map;
+    }
+}

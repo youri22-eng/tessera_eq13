@@ -1,0 +1,16 @@
+package com.TESSERA.Eq13Tessera.motor.ir;
+
+public enum OpCode {
+    GET_EVENT_STATE,
+    SET_EVENT_STATE,
+    GET_TICKET_ATTR,
+    SET_TICKET_PRICE,
+    SET_TICKET_STOCK,
+    COMPARE,
+    JUMP_IF_FALSE,
+    QUERY_ENTITY,
+    LIST_ENTITIES,
+    NOTIFY,
+    SEND_EMAIL,
+    HALT
+}

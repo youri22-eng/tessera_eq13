@@ -1,0 +1,15 @@
+meta {
+  name: 16 - Motor Simbolos
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/api/motor/simbolos
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
