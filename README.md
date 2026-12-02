@@ -5,8 +5,9 @@ En México, la plataforma de venta de boletos más grande es Ticketmaster; sin e
 
 ## Integrantes de equipo 13:
 - Salinas Cenobio Leonel Isaac
-- Pliego Mendez Alondra
-- Gomez Garcia Paris Lizette
+- Sanchez Chavez Adriana Monserrat
+- Ruiz Chavez Youri Jorkaeff
+- Pérez Santiago Karla
 
 ## Tecnologías utilizadas
 
@@ -34,7 +35,7 @@ En México, la plataforma de venta de boletos más grande es Ticketmaster; sin e
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/AlondraPliego/tessera_eq13.git
+git clone https://github.com/youri22-eng/tessera_eq13.git
 ```
 
 ### 2. Entrar al proyecto
@@ -54,7 +55,7 @@ CREATE DATABASE tessera_db;
 Copiar el archivo de ejemplo y renombrarlo:
 
 ```bash
-cp src/main/resources/aplication.properties.example src/main/resources/application.properties
+cp src/main/resources/application.properties.example src/main/resources/application.properties
 ```
 
 Editar `application.properties` con tus credenciales reales de MySQL (usuario, contraseña) y, si vas a probar las integraciones externas, con tus propias claves:
@@ -66,6 +67,7 @@ Editar `application.properties` con tus credenciales reales de MySQL (usuario, c
 | `spring.mail.*` | Servidor SMTP para el envío de correos de confirmación |
 | `twilio.*` | Credenciales de Twilio para SMS/WhatsApp |
 | `seatmap.*` | Credenciales de la organización en Seatmap.pro |
+| `app.uploads.dir` / `app.uploads.public-path` | Carpeta donde se guardan los flyers subidos (**obligatorio**, sin esto el backend no arranca) |
 
 > `application.properties` no se sube a GitHub (está en `.gitignore`), por eso cada integrante configura el suyo localmente a partir del `.example`.
 
@@ -75,7 +77,7 @@ Editar `application.properties` con tus credenciales reales de MySQL (usuario, c
 mvn spring-boot:run
 ```
 
-Flyway ejecutará automáticamente todas las migraciones (`V1` a `V7`) al iniciar la aplicación, dejando el esquema y los datos de prueba listos.
+Flyway ejecutará automáticamente todas las migraciones (`V1` a `V10`) al iniciar la aplicación, dejando el esquema y los datos de prueba listos.
 
 ## Migraciones de Base de Datos
 
