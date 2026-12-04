@@ -143,10 +143,6 @@ https://tessera.rocks
 ## GitHub Projects
 https://github.com/users/AlondraPliego/projects/2
 
-## Link de Figma
-Link del prototipo de Figma "TESSERA":
-https://www.figma.com/proto/raYtsCgJRL17HA7ae6XHXe/BOLETERIA-OAXACA?node-id=3-14&p=f&t=6kZF8IE23iCrELK5-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A5
-
 ## Motor de Instrucciones TesseraScript (Lenguajes y Autómatas II)
 El proyecto integra un compilador e intérprete completo (`com.TESSERA.Eq13Tessera.motor`) para controlar eventos, boletos, notificaciones y correos SMTP de prueba mediante instrucciones formales.
 

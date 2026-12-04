@@ -86,7 +86,7 @@ public class MotorService {
         }
         return notificacionRepository.findTop20ByUsuarioIdOrderByIdDesc(usuario.getUsuarioId());
     }
-
+        // EJECUTAR SCRIPT 
     public EjecutarComandoResponse ejecutarScript(String script, Usuario usuario) {
         EjecutarComandoResponse response = new EjecutarComandoResponse();
         SymbolTable symbolTable = construirTablaSimbolos(usuario);
